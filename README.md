@@ -343,16 +343,7 @@ docker pull phhs2/controle-de-medicamentos:1.0.0
 docker run -it phhs2/controle-de-medicamentos:1.0.0
 ```
 
-**2. Faz commit e push na main:**
-
-```bash
-git checkout main
-git add README.md
-git commit -m "docs: adiciona link do deploy no Docker Hub"
-git push origin main
-```
-
-**3. Confere ele** — abre no navegador:
+**2. Confere ele** — abre no navegador:
 https://hub.docker.com/r/phhs2/controle-de-medicamentos
  
 ---
