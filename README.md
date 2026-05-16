@@ -331,8 +331,29 @@ Este projeto segue o padrão de **versionamento semântico** (`MAJOR.MINOR.PATCH
 - `PATCH` — correções de bugs
  
 **Versão atual: `1.0.0`**
- 
-O histórico completo de mudanças está documentado no [CHANGELOG.md](CHANGELOG.md).
+
+## 🐳 Deploy — Executar via Docker
+
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-phhs2%2Fcontrole--de--medicamentos-blue?logo=docker)](https://hub.docker.com/r/phhs2/controle-de-medicamentos)
+
+Qualquer pessoa pode rodar a aplicação sem instalar Python:
+
+```bash
+docker pull phhs2/controle-de-medicamentos:1.0.0
+docker run -it phhs2/controle-de-medicamentos:1.0.0
+```
+
+**2. Faz commit e push na main:**
+
+```bash
+git checkout main
+git add README.md
+git commit -m "docs: adiciona link do deploy no Docker Hub"
+git push origin main
+```
+
+**3. Confere ele** — abre no navegador:
+https://hub.docker.com/r/phhs2/controle-de-medicamentos
  
 ---
  
